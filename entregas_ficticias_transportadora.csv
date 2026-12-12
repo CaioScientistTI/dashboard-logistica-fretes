@@ -1,0 +1,421 @@
+id_entrega,data_coleta,data_prevista,data_entrega,cliente,rota,tipo_carga,veiculo,peso_kg,distancia_km,custo_frete_rs,valor_cobrado_rs,status_prazo,dias_atraso
+E0298,2026-06-01,2026-06-02,2026-06-02,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,VUC,2375,150,578.78,772.36,No prazo,0
+E0417,2026-06-01,2026-06-02,2026-06-02,Omega Varejo,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,21749,100,696.29,929.26,No prazo,0
+E0016,2026-06-01,2026-06-03,2026-06-05,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,3965,500,1772.77,2390.19,Atrasada,2
+E0327,2026-06-03,2026-06-05,2026-06-05,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Fracionada,VUC,3706,590,1944.62,2426.74,No prazo,0
+E0034,2026-06-03,2026-06-04,2026-06-04,Omega Varejo,Campinas-SP > Santos-SP,Paletizada,Truck,4700,150,842.44,1064.71,No prazo,0
+E0255,2026-06-03,2026-06-04,2026-06-04,Beta Autopecas,Campinas-SP > Santos-SP,Seca,Toco,14518,150,741.27,1017.91,No prazo,0
+E0032,2026-06-03,2026-06-05,2026-06-05,Omega Varejo,Campinas-SP > Curitiba-PR,Seca,Truck,17917,530,1910.27,2577.0,No prazo,0
+E0311,2026-06-04,2026-06-06,2026-06-06,Gama Farma,Campinas-SP > Belo Horizonte-MG,Refrigerada,Toco,18924,590,2417.45,3186.95,No prazo,0
+E0207,2026-06-05,2026-06-07,2026-06-07,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,Carreta,13831,530,2722.33,3481.82,No prazo,0
+E0170,2026-06-05,2026-06-07,2026-06-07,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Paletizada,Carreta,21831,590,3234.06,4258.4,No prazo,0
+E0058,2026-06-06,2026-06-08,2026-06-08,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,11826,500,1988.74,2444.05,No prazo,0
+E0061,2026-06-07,2026-06-08,2026-06-08,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Fracionada,Carreta,15428,100,606.92,713.15,No prazo,0
+E0088,2026-06-07,2026-06-08,2026-06-08,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,VUC,19182,100,483.16,606.33,No prazo,0
+E0093,2026-06-08,2026-06-09,2026-06-09,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,Carreta,10482,150,998.33,1176.45,No prazo,0
+E0379,2026-06-08,2026-06-10,2026-06-10,Alfa Alimentos,Campinas-SP > Curitiba-PR,Refrigerada,Carreta,7553,530,3407.07,4393.12,No prazo,0
+E0136,2026-06-08,2026-06-09,2026-06-09,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Refrigerada,Toco,14057,100,511.26,668.53,No prazo,0
+E0117,2026-06-10,2026-06-12,2026-06-13,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Seca,Truck,7993,590,2174.31,2814.27,Atrasada,1
+E0399,2026-06-10,2026-06-12,2026-06-15,Sigma Quimica,Campinas-SP > Curitiba-PR,Paletizada,Truck,19761,530,1964.51,2210.33,Atrasada,3
+E0274,2026-06-10,2026-06-12,2026-06-12,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,Truck,8434,590,2228.44,2850.83,No prazo,0
+E0039,2026-06-11,2026-06-13,2026-06-15,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Refrigerada,Truck,11889,590,3138.22,3640.91,Atrasada,2
+E0045,2026-06-12,2026-06-13,2026-06-13,Delta Moveis,Campinas-SP > Santos-SP,Seca,Carreta,12234,150,948.68,1216.23,No prazo,0
+E0407,2026-06-12,2026-06-13,2026-06-13,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Refrigerada,VUC,12015,100,518.1,698.61,No prazo,0
+E0196,2026-06-13,2026-06-15,2026-06-18,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Fracionada,Carreta,5533,590,3059.89,4034.19,Atrasada,3
+E0174,2026-06-13,2026-06-14,2026-06-14,Gama Farma,Campinas-SP > Santos-SP,Paletizada,Truck,12359,150,702.0,949.53,No prazo,0
+E0334,2026-06-13,2026-06-14,2026-06-16,Gama Farma,Campinas-SP > Santos-SP,Paletizada,Carreta,1318,150,936.9,1110.19,Atrasada,2
+E0406,2026-06-13,2026-06-14,2026-06-14,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,VUC,12103,100,523.33,601.9,No prazo,0
+E0236,2026-06-13,2026-06-14,2026-06-14,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,14683,220,907.85,1030.12,No prazo,0
+E0023,2026-06-14,2026-06-15,2026-06-15,Sigma Quimica,Campinas-SP > Santos-SP,Seca,Truck,13493,150,668.08,791.44,No prazo,0
+E0036,2026-06-14,2026-06-15,2026-06-15,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Fracionada,VUC,1744,100,527.12,724.66,No prazo,0
+E0104,2026-06-15,2026-06-17,2026-06-17,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,5070,590,2029.33,2691.0,No prazo,0
+E0026,2026-06-16,2026-06-17,2026-06-19,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,8990,220,899.07,1230.74,Atrasada,2
+E0294,2026-06-16,2026-06-18,2026-06-20,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Carreta,10905,500,2384.37,3260.92,Atrasada,2
+E0028,2026-06-16,2026-06-17,2026-06-17,Gama Farma,Campinas-SP > Santos-SP,Seca,Truck,19442,150,791.22,918.55,No prazo,0
+E0328,2026-06-16,2026-06-17,2026-06-20,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Paletizada,Truck,1738,220,925.44,1146.8,Atrasada,3
+E0010,2026-06-17,2026-06-18,2026-06-18,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Paletizada,Carreta,21777,220,1378.62,1708.53,No prazo,0
+E0125,2026-06-17,2026-06-19,2026-06-19,Delta Moveis,Campinas-SP > Curitiba-PR,Paletizada,Truck,15111,530,2138.71,2799.75,No prazo,0
+E0368,2026-06-18,2026-06-19,2026-06-19,Delta Moveis,Campinas-SP > Sao Paulo-SP,Fracionada,VUC,9350,100,376.62,498.83,No prazo,0
+E0324,2026-06-18,2026-06-20,2026-06-20,Gama Farma,Campinas-SP > Curitiba-PR,Paletizada,VUC,3130,530,1373.95,1642.99,No prazo,0
+E0312,2026-06-19,2026-06-20,2026-06-20,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,Truck,8891,100,666.42,815.35,No prazo,0
+E0021,2026-06-19,2026-06-21,2026-06-21,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Toco,7320,500,1847.26,2345.68,No prazo,0
+E0273,2026-06-19,2026-06-21,2026-06-21,Omega Varejo,Campinas-SP > Curitiba-PR,Fracionada,Toco,17810,530,2053.86,2523.7,No prazo,0
+E0142,2026-06-20,2026-06-22,2026-06-22,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,23548,590,1904.11,2142.93,No prazo,0
+E0149,2026-06-20,2026-06-21,2026-06-21,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,Toco,19316,150,584.08,722.47,No prazo,0
+E0323,2026-06-20,2026-06-22,2026-06-22,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Seca,Truck,6176,500,1840.2,2517.51,No prazo,0
+E0297,2026-06-20,2026-06-21,2026-06-23,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,VUC,23064,150,599.33,722.25,Atrasada,2
+E0392,2026-06-21,2026-06-23,2026-06-23,Gama Farma,Campinas-SP > Curitiba-PR,Refrigerada,VUC,21091,530,1877.92,2474.93,No prazo,0
+E0190,2026-06-21,2026-06-23,2026-06-23,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Paletizada,Carreta,20780,590,3012.56,3876.13,No prazo,0
+E0007,2026-06-21,2026-06-22,2026-06-22,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,15157,220,740.97,898.33,No prazo,0
+E0176,2026-06-21,2026-06-23,2026-06-23,Omega Varejo,Campinas-SP > Curitiba-PR,Refrigerada,VUC,10825,530,1846.46,2215.18,No prazo,0
+E0213,2026-06-21,2026-06-23,2026-06-23,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,7311,590,2054.32,2672.68,No prazo,0
+E0017,2026-06-21,2026-06-22,2026-06-22,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,17755,100,517.91,707.56,No prazo,0
+E0164,2026-06-21,2026-06-23,2026-06-26,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Seca,VUC,3546,590,1626.18,1879.5,Atrasada,3
+E0155,2026-06-22,2026-06-24,2026-06-24,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,VUC,4487,590,1967.51,2713.71,No prazo,0
+E0329,2026-06-22,2026-06-24,2026-06-24,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,2752,500,1965.7,2694.38,No prazo,0
+E0131,2026-06-22,2026-06-23,2026-06-23,Delta Moveis,Campinas-SP > Sao Paulo-SP,Seca,VUC,4563,100,495.12,626.84,No prazo,0
+E0353,2026-06-23,2026-06-24,2026-06-24,Sigma Quimica,Campinas-SP > Santos-SP,Paletizada,Toco,673,150,530.07,641.98,No prazo,0
+E0316,2026-06-23,2026-06-25,2026-06-25,Alfa Alimentos,Campinas-SP > Curitiba-PR,Fracionada,Truck,10434,530,2042.25,2350.74,No prazo,0
+E0070,2026-06-23,2026-06-25,2026-06-25,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Refrigerada,Toco,18972,590,2287.88,2856.46,No prazo,0
+E0002,2026-06-23,2026-06-25,2026-06-25,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Seca,Truck,3370,500,1830.78,2317.63,No prazo,0
+E0264,2026-06-23,2026-06-25,2026-06-25,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Seca,VUC,12923,590,1818.3,2076.54,No prazo,0
+E0346,2026-06-24,2026-06-25,2026-06-25,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Refrigerada,Truck,17550,100,654.75,767.62,No prazo,0
+E0408,2026-06-24,2026-06-26,2026-06-26,Gama Farma,Campinas-SP > Belo Horizonte-MG,Refrigerada,Truck,13432,590,2835.94,3460.66,No prazo,0
+E0121,2026-06-24,2026-06-25,2026-06-25,Beta Autopecas,Campinas-SP > Santos-SP,Seca,Truck,11228,150,699.06,820.24,No prazo,0
+E0012,2026-06-24,2026-06-25,2026-06-25,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,22598,100,703.63,897.08,No prazo,0
+E0130,2026-06-25,2026-06-27,2026-06-30,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,12565,590,1831.56,2094.79,Atrasada,3
+E0005,2026-06-25,2026-06-27,2026-06-27,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,Truck,15354,590,2469.42,2816.34,No prazo,0
+E0343,2026-06-26,2026-06-27,2026-06-27,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,17787,220,901.46,1188.71,No prazo,0
+E0215,2026-06-26,2026-06-28,2026-06-29,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,Truck,22621,530,2176.32,2667.72,Atrasada,1
+E0370,2026-06-26,2026-06-27,2026-06-27,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,VUC,17851,100,438.06,534.25,No prazo,0
+E0305,2026-06-27,2026-06-28,2026-06-28,Gama Farma,Campinas-SP > Sao Paulo-SP,Paletizada,VUC,4793,100,400.87,515.84,No prazo,0
+E0052,2026-06-28,2026-06-30,2026-06-30,Beta Autopecas,Campinas-SP > Curitiba-PR,Refrigerada,Toco,1945,530,2355.62,2917.86,No prazo,0
+E0354,2026-06-28,2026-06-29,2026-06-29,Alfa Alimentos,Campinas-SP > Santos-SP,Seca,Toco,14659,150,699.02,872.52,No prazo,0
+E0291,2026-06-29,2026-07-01,2026-07-02,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,18061,500,1609.0,2030.64,Atrasada,1
+E0065,2026-06-30,2026-07-01,2026-07-01,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Seca,Truck,10522,220,1019.0,1246.37,No prazo,0
+E0094,2026-06-30,2026-07-02,2026-07-02,Alfa Alimentos,Campinas-SP > Curitiba-PR,Refrigerada,Toco,23781,530,2325.25,3108.92,No prazo,0
+E0293,2026-07-01,2026-07-02,2026-07-02,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,5738,220,1011.5,1187.3,No prazo,0
+E0064,2026-07-03,2026-07-05,2026-07-05,Sigma Quimica,Campinas-SP > Curitiba-PR,Seca,Carreta,15538,530,2783.62,3556.16,No prazo,0
+E0337,2026-07-03,2026-07-04,2026-07-04,Gama Farma,Campinas-SP > Sao Paulo-SP,Seca,Truck,15405,100,574.55,766.24,No prazo,0
+E0188,2026-07-03,2026-07-05,2026-07-05,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Carreta,14476,500,3503.53,4037.05,No prazo,0
+E0367,2026-07-03,2026-07-04,2026-07-07,Delta Moveis,Campinas-SP > Sao Paulo-SP,Seca,Toco,6916,100,513.09,609.06,Atrasada,3
+E0411,2026-07-04,2026-07-06,2026-07-06,Delta Moveis,Campinas-SP > Curitiba-PR,Seca,Toco,14740,530,1694.99,1903.84,No prazo,0
+E0347,2026-07-04,2026-07-06,2026-07-06,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Refrigerada,VUC,2251,590,2122.96,2805.14,No prazo,0
+E0231,2026-07-05,2026-07-06,2026-07-06,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,VUC,12833,150,616.42,750.59,No prazo,0
+E0171,2026-07-05,2026-07-06,2026-07-06,Gama Farma,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,22735,100,734.97,858.0,No prazo,0
+E0172,2026-07-05,2026-07-06,2026-07-06,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,9915,100,463.24,556.84,No prazo,0
+E0183,2026-07-05,2026-07-06,2026-07-06,Delta Moveis,Campinas-SP > Sao Paulo-SP,Refrigerada,Toco,3176,100,589.21,762.22,No prazo,0
+E0214,2026-07-06,2026-07-07,2026-07-07,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,1963,100,836.84,987.92,No prazo,0
+E0402,2026-07-06,2026-07-08,2026-07-10,Alfa Alimentos,Campinas-SP > Curitiba-PR,Seca,VUC,4035,530,1439.63,1903.58,Atrasada,2
+E0259,2026-07-06,2026-07-07,2026-07-07,Sigma Quimica,Campinas-SP > Santos-SP,Seca,VUC,2059,150,472.63,571.2,No prazo,0
+E0168,2026-07-07,2026-07-09,2026-07-09,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Seca,VUC,8182,590,1703.43,1945.76,No prazo,0
+E0286,2026-07-07,2026-07-09,2026-07-09,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,19135,500,2418.81,3047.02,No prazo,0
+E0278,2026-07-07,2026-07-09,2026-07-09,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,7078,590,1851.12,2284.14,No prazo,0
+E0123,2026-07-08,2026-07-09,2026-07-09,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Paletizada,Carreta,3902,220,1000.32,1213.53,No prazo,0
+E0405,2026-07-09,2026-07-10,2026-07-10,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,Truck,8685,100,499.82,594.12,No prazo,0
+E0339,2026-07-09,2026-07-10,2026-07-10,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,VUC,16647,100,432.24,493.97,No prazo,0
+E0277,2026-07-09,2026-07-11,2026-07-11,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,9980,590,2396.71,3202.35,No prazo,0
+E0166,2026-07-09,2026-07-11,2026-07-11,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,9740,500,1722.79,2117.58,No prazo,0
+E0080,2026-07-09,2026-07-10,2026-07-10,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Paletizada,Truck,8432,220,1051.15,1340.21,No prazo,0
+E0391,2026-07-09,2026-07-10,2026-07-12,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,18958,220,917.63,1198.49,Atrasada,2
+E0189,2026-07-10,2026-07-12,2026-07-12,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Refrigerada,VUC,23543,590,2391.95,3235.54,No prazo,0
+E0179,2026-07-11,2026-07-12,2026-07-12,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,4436,100,545.17,661.92,No prazo,0
+E0004,2026-07-11,2026-07-12,2026-07-12,Delta Moveis,Campinas-SP > Santos-SP,Paletizada,VUC,5394,150,531.44,608.03,No prazo,0
+E0152,2026-07-11,2026-07-13,2026-07-16,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,13694,590,2139.56,2747.26,Atrasada,3
+E0090,2026-07-12,2026-07-14,2026-07-17,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Fracionada,VUC,22011,590,1496.67,1798.66,Atrasada,3
+E0037,2026-07-12,2026-07-13,2026-07-13,Delta Moveis,Campinas-SP > Santos-SP,Fracionada,Truck,3965,150,689.6,870.17,No prazo,0
+E0318,2026-07-13,2026-07-15,2026-07-15,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Paletizada,Truck,1261,590,2234.71,2539.99,No prazo,0
+E0266,2026-07-13,2026-07-15,2026-07-17,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,VUC,16167,530,1469.91,1921.81,Atrasada,2
+E0086,2026-07-13,2026-07-15,2026-07-15,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,4374,590,1910.56,2608.1,No prazo,0
+E0018,2026-07-13,2026-07-15,2026-07-18,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Carreta,17971,590,2738.08,3350.69,Atrasada,3
+E0393,2026-07-14,2026-07-16,2026-07-16,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,4540,500,1982.23,2441.21,No prazo,0
+E0049,2026-07-14,2026-07-15,2026-07-15,Alfa Alimentos,Campinas-SP > Santos-SP,Paletizada,VUC,3360,150,676.24,811.97,No prazo,0
+E0105,2026-07-14,2026-07-15,2026-07-16,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Fracionada,Carreta,16607,220,1212.54,1438.11,Atrasada,1
+E0079,2026-07-18,2026-07-19,2026-07-19,Gama Farma,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,2441,100,553.3,718.45,No prazo,0
+E0098,2026-07-19,2026-07-20,2026-07-20,Beta Autopecas,Campinas-SP > Santos-SP,Fracionada,Carreta,13760,150,1009.46,1370.33,No prazo,0
+E0242,2026-07-19,2026-07-20,2026-07-20,Gama Farma,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,2684,100,635.74,823.01,No prazo,0
+E0024,2026-07-19,2026-07-21,2026-07-21,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,6312,500,1903.6,2351.35,No prazo,0
+E0047,2026-07-20,2026-07-22,2026-07-22,Sigma Quimica,Campinas-SP > Curitiba-PR,Fracionada,Carreta,20469,530,2734.7,3063.15,No prazo,0
+E0076,2026-07-20,2026-07-21,2026-07-24,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,19619,220,705.14,942.41,Atrasada,3
+E0050,2026-07-21,2026-07-22,2026-07-22,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,15869,220,1301.23,1597.59,No prazo,0
+E0066,2026-07-21,2026-07-22,2026-07-22,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,Truck,23145,100,705.84,938.37,No prazo,0
+E0361,2026-07-22,2026-07-23,2026-07-23,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,21212,100,825.28,949.1,No prazo,0
+E0331,2026-07-22,2026-07-23,2026-07-23,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,3762,220,1212.71,1396.3,No prazo,0
+E0243,2026-07-26,2026-07-28,2026-07-28,Beta Autopecas,Campinas-SP > Curitiba-PR,Paletizada,VUC,802,530,1574.66,1811.65,No prazo,0
+E0226,2026-07-26,2026-07-27,2026-07-27,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,17607,220,830.89,954.84,No prazo,0
+E0344,2026-07-27,2026-07-29,2026-07-29,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Carreta,6070,500,2520.85,3280.59,No prazo,0
+E0233,2026-07-28,2026-07-29,2026-07-29,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Paletizada,Toco,22369,100,478.81,638.77,No prazo,0
+E0418,2026-07-28,2026-07-30,2026-07-30,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,VUC,23759,530,1521.77,1792.12,No prazo,0
+E0415,2026-07-28,2026-07-30,2026-07-30,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Toco,8000,500,1742.57,2154.7,No prazo,0
+E0350,2026-07-28,2026-07-29,2026-07-29,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,Toco,10353,150,672.67,880.86,No prazo,0
+E0398,2026-07-29,2026-07-30,2026-07-30,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Carreta,1018,220,1364.94,1781.09,No prazo,0
+E0020,2026-07-29,2026-07-31,2026-07-31,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Seca,Truck,23494,500,1715.3,2304.51,No prazo,0
+E0042,2026-07-29,2026-07-30,2026-07-30,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,11056,220,1033.82,1232.91,No prazo,0
+E0330,2026-07-31,2026-08-02,2026-08-04,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,23261,590,1882.74,2223.02,Atrasada,2
+E0124,2026-07-31,2026-08-02,2026-08-02,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Seca,Carreta,8995,500,2710.49,3115.84,No prazo,0
+E0040,2026-07-31,2026-08-01,2026-08-01,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Fracionada,Truck,6177,220,920.32,1222.72,No prazo,0
+E0198,2026-08-01,2026-08-02,2026-08-02,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Paletizada,Truck,1956,220,1079.94,1393.24,No prazo,0
+E0240,2026-08-01,2026-08-02,2026-08-02,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,2188,220,1164.11,1464.22,No prazo,0
+E0321,2026-08-02,2026-08-03,2026-08-03,Delta Moveis,Campinas-SP > Sao Paulo-SP,Paletizada,Toco,5217,100,431.03,544.71,No prazo,0
+E0022,2026-08-02,2026-08-04,2026-08-04,Delta Moveis,Campinas-SP > Curitiba-PR,Refrigerada,Truck,3476,530,2411.76,2994.02,No prazo,0
+E0033,2026-08-02,2026-08-04,2026-08-04,Gama Farma,Campinas-SP > Belo Horizonte-MG,Refrigerada,Toco,18100,590,2615.58,3374.19,No prazo,0
+E0222,2026-08-03,2026-08-04,2026-08-04,Gama Farma,Campinas-SP > Sao Paulo-SP,Fracionada,Carreta,14938,100,680.71,865.48,No prazo,0
+E0234,2026-08-03,2026-08-05,2026-08-08,Gama Farma,Campinas-SP > Curitiba-PR,Refrigerada,VUC,6476,530,1967.89,2618.21,Atrasada,3
+E0041,2026-08-03,2026-08-05,2026-08-06,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Seca,Toco,1568,590,1878.31,2274.47,Atrasada,1
+E0413,2026-08-03,2026-08-05,2026-08-08,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,Carreta,18595,530,2471.46,3368.44,Atrasada,3
+E0110,2026-08-04,2026-08-05,2026-08-05,Sigma Quimica,Campinas-SP > Santos-SP,Refrigerada,Truck,20860,150,814.99,919.86,No prazo,0
+E0106,2026-08-05,2026-08-06,2026-08-06,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,VUC,22503,150,526.2,724.47,No prazo,0
+E0388,2026-08-06,2026-08-07,2026-08-07,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,VUC,21744,150,752.05,1012.69,No prazo,0
+E0115,2026-08-07,2026-08-09,2026-08-09,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Truck,22413,500,1763.64,2125.68,No prazo,0
+E0011,2026-08-07,2026-08-08,2026-08-08,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,19421,220,745.19,933.33,No prazo,0
+E0101,2026-08-07,2026-08-09,2026-08-12,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,11066,590,2156.97,2767.32,Atrasada,3
+E0262,2026-08-08,2026-08-09,2026-08-09,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,10676,220,919.38,1136.01,No prazo,0
+E0069,2026-08-09,2026-08-11,2026-08-14,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Toco,14572,500,1748.65,2070.1,Atrasada,3
+E0263,2026-08-09,2026-08-10,2026-08-10,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,Carreta,14422,100,661.8,758.99,No prazo,0
+E0035,2026-08-09,2026-08-11,2026-08-11,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Refrigerada,VUC,6971,590,2343.62,2922.54,No prazo,0
+E0096,2026-08-10,2026-08-12,2026-08-12,Gama Farma,Campinas-SP > Curitiba-PR,Paletizada,Truck,9568,530,2227.08,3072.73,No prazo,0
+E0252,2026-08-10,2026-08-12,2026-08-12,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Seca,Toco,6174,500,1504.12,1778.85,No prazo,0
+E0290,2026-08-10,2026-08-11,2026-08-11,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Paletizada,Carreta,15285,220,1312.25,1657.28,No prazo,0
+E0148,2026-08-10,2026-08-12,2026-08-12,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Truck,10471,500,1719.98,2298.31,No prazo,0
+E0377,2026-08-10,2026-08-12,2026-08-12,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,22620,590,2224.19,2749.07,No prazo,0
+E0119,2026-08-11,2026-08-12,2026-08-12,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,14828,100,613.15,702.57,No prazo,0
+E0134,2026-08-11,2026-08-13,2026-08-16,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,20255,500,1769.67,2107.77,Atrasada,3
+E0314,2026-08-11,2026-08-12,2026-08-12,Gama Farma,Campinas-SP > Sao Paulo-SP,Seca,Carreta,5391,100,700.93,924.13,No prazo,0
+E0139,2026-08-12,2026-08-13,2026-08-13,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,VUC,1788,150,540.98,606.98,No prazo,0
+E0048,2026-08-13,2026-08-14,2026-08-14,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,14776,220,830.26,1101.23,No prazo,0
+E0313,2026-08-13,2026-08-14,2026-08-14,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,Toco,23296,150,694.06,888.52,No prazo,0
+E0165,2026-08-13,2026-08-15,2026-08-15,Sigma Quimica,Campinas-SP > Curitiba-PR,Refrigerada,Toco,14999,530,2322.85,2756.15,No prazo,0
+E0212,2026-08-13,2026-08-14,2026-08-15,Omega Varejo,Campinas-SP > Sao Paulo-SP,Fracionada,Toco,11609,100,444.78,608.63,Atrasada,1
+E0006,2026-08-15,2026-08-16,2026-08-16,Omega Varejo,Campinas-SP > Santos-SP,Paletizada,Carreta,23387,150,1012.07,1209.67,No prazo,0
+E0077,2026-08-15,2026-08-16,2026-08-16,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,763,220,757.13,1039.78,No prazo,0
+E0107,2026-08-16,2026-08-17,2026-08-17,Delta Moveis,Campinas-SP > Santos-SP,Paletizada,Toco,10199,150,651.28,747.49,No prazo,0
+E0383,2026-08-16,2026-08-17,2026-08-20,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,Truck,11319,150,650.45,772.67,Atrasada,3
+E0015,2026-08-16,2026-08-17,2026-08-17,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,Carreta,12552,150,1171.55,1593.11,No prazo,0
+E0204,2026-08-16,2026-08-18,2026-08-20,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Fracionada,VUC,15861,500,1385.65,1904.95,Atrasada,2
+E0373,2026-08-17,2026-08-19,2026-08-19,Gama Farma,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,7769,590,2486.97,3285.9,No prazo,0
+E0325,2026-08-17,2026-08-18,2026-08-18,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,Toco,12367,150,852.63,1126.95,No prazo,0
+E0140,2026-08-17,2026-08-18,2026-08-18,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Paletizada,VUC,11051,220,775.93,904.49,No prazo,0
+E0075,2026-08-18,2026-08-20,2026-08-20,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Seca,Carreta,10639,590,3081.18,4003.82,No prazo,0
+E0173,2026-08-19,2026-08-21,2026-08-21,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,VUC,1499,500,1403.11,1886.0,No prazo,0
+E0135,2026-08-19,2026-08-21,2026-08-21,Gama Farma,Campinas-SP > Belo Horizonte-MG,Seca,Carreta,4994,590,2830.53,3715.5,No prazo,0
+E0031,2026-08-20,2026-08-21,2026-08-21,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Fracionada,Carreta,22309,220,1298.48,1770.21,No prazo,0
+E0246,2026-08-21,2026-08-22,2026-08-22,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,1798,220,747.51,840.36,No prazo,0
+E0374,2026-08-22,2026-08-24,2026-08-24,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,6458,590,2447.49,3212.69,No prazo,0
+E0091,2026-08-22,2026-08-23,2026-08-23,Delta Moveis,Campinas-SP > Sao Paulo-SP,Seca,Toco,13841,100,547.88,721.38,No prazo,0
+E0128,2026-08-23,2026-08-25,2026-08-25,Omega Varejo,Campinas-SP > Curitiba-PR,Paletizada,Toco,16865,530,1729.42,1988.4,No prazo,0
+E0062,2026-08-23,2026-08-25,2026-08-27,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,8566,590,1819.58,2062.57,Atrasada,2
+E0143,2026-08-23,2026-08-24,2026-08-24,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,3187,220,720.94,917.83,No prazo,0
+E0071,2026-08-23,2026-08-24,2026-08-24,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,8765,220,1059.86,1429.57,No prazo,0
+E0057,2026-08-24,2026-08-26,2026-08-28,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,7077,500,2143.56,2928.05,Atrasada,2
+E0154,2026-08-25,2026-08-26,2026-08-29,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,VUC,10465,100,459.3,585.47,Atrasada,3
+E0153,2026-08-25,2026-08-26,2026-08-26,Gama Farma,Campinas-SP > Sao Paulo-SP,Seca,Toco,9610,100,567.87,764.95,No prazo,0
+E0113,2026-08-26,2026-08-27,2026-08-27,Delta Moveis,Campinas-SP > Sao Paulo-SP,Seca,Carreta,7692,100,678.28,930.25,No prazo,0
+E0151,2026-08-27,2026-08-28,2026-08-28,Alfa Alimentos,Campinas-SP > Santos-SP,Refrigerada,Truck,8418,150,945.69,1187.71,No prazo,0
+E0419,2026-08-27,2026-08-29,2026-08-29,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,23306,590,1930.55,2232.71,No prazo,0
+E0063,2026-08-29,2026-08-30,2026-08-31,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Truck,1316,220,1069.14,1239.8,Atrasada,1
+E0308,2026-08-29,2026-08-31,2026-08-31,Gama Farma,Campinas-SP > Curitiba-PR,Refrigerada,Carreta,9375,530,3164.82,4038.32,No prazo,0
+E0249,2026-08-30,2026-08-31,2026-09-01,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Fracionada,Carreta,18064,220,1337.36,1792.25,Atrasada,1
+E0332,2026-08-31,2026-09-01,2026-09-02,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Paletizada,Toco,8983,220,875.01,1049.22,Atrasada,1
+E0341,2026-08-31,2026-09-02,2026-09-02,Omega Varejo,Campinas-SP > Curitiba-PR,Fracionada,VUC,18835,530,1500.0,1690.16,No prazo,0
+E0288,2026-08-31,2026-09-01,2026-09-04,Delta Moveis,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,12881,100,795.38,1032.42,Atrasada,3
+E0169,2026-09-01,2026-09-02,2026-09-02,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,Toco,15705,100,474.02,562.16,No prazo,0
+E0185,2026-09-01,2026-09-03,2026-09-03,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Seca,Carreta,4850,500,2526.06,3193.05,No prazo,0
+E0202,2026-09-02,2026-09-03,2026-09-03,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Fracionada,Truck,1784,220,1091.64,1357.1,No prazo,0
+E0112,2026-09-02,2026-09-04,2026-09-06,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Carreta,8720,500,2781.25,3654.86,Atrasada,2
+E0111,2026-09-02,2026-09-03,2026-09-03,Beta Autopecas,Campinas-SP > Santos-SP,Seca,VUC,11005,150,481.12,637.24,No prazo,0
+E0181,2026-09-02,2026-09-04,2026-09-04,Gama Farma,Campinas-SP > Curitiba-PR,Paletizada,Carreta,4017,530,2519.6,3075.47,No prazo,0
+E0200,2026-09-02,2026-09-03,2026-09-03,Delta Moveis,Campinas-SP > Sao Paulo-SP,Seca,Carreta,12179,100,631.46,781.17,No prazo,0
+E0320,2026-09-03,2026-09-04,2026-09-04,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Seca,Truck,7784,220,972.68,1307.63,No prazo,0
+E0186,2026-09-03,2026-09-05,2026-09-05,Omega Varejo,Campinas-SP > Curitiba-PR,Refrigerada,Truck,2454,530,2854.15,3551.86,No prazo,0
+E0038,2026-09-03,2026-09-05,2026-09-05,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,4476,500,2141.43,2939.69,No prazo,0
+E0302,2026-09-04,2026-09-05,2026-09-05,Sigma Quimica,Campinas-SP > Santos-SP,Refrigerada,Truck,13287,150,962.45,1136.54,No prazo,0
+E0162,2026-09-04,2026-09-06,2026-09-06,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Seca,VUC,3048,500,1469.66,1702.32,No prazo,0
+E0357,2026-09-05,2026-09-06,2026-09-06,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Truck,11373,220,990.95,1291.38,No prazo,0
+E0209,2026-09-05,2026-09-07,2026-09-07,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Fracionada,VUC,18200,590,1940.66,2517.02,No prazo,0
+E0355,2026-09-05,2026-09-07,2026-09-10,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,16011,590,2386.86,2813.28,Atrasada,3
+E0099,2026-09-06,2026-09-08,2026-09-08,Sigma Quimica,Campinas-SP > Curitiba-PR,Refrigerada,Toco,1513,530,2432.41,3274.32,No prazo,0
+E0108,2026-09-06,2026-09-08,2026-09-11,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,1018,500,1380.64,1749.47,Atrasada,3
+E0141,2026-09-06,2026-09-08,2026-09-08,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,VUC,2661,500,1954.95,2199.07,No prazo,0
+E0340,2026-09-07,2026-09-08,2026-09-11,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Carreta,20968,220,1566.87,2073.44,Atrasada,3
+E0175,2026-09-07,2026-09-09,2026-09-12,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,12337,590,1812.02,2372.01,Atrasada,3
+E0241,2026-09-08,2026-09-09,2026-09-09,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,21491,220,897.9,1027.23,No prazo,0
+E0365,2026-09-08,2026-09-10,2026-09-10,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,15906,500,2595.01,3388.36,No prazo,0
+E0218,2026-09-10,2026-09-12,2026-09-12,Beta Autopecas,Campinas-SP > Curitiba-PR,Paletizada,Truck,603,530,2058.35,2457.64,No prazo,0
+E0258,2026-09-10,2026-09-11,2026-09-11,Gama Farma,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,18869,100,791.44,954.67,No prazo,0
+E0362,2026-09-10,2026-09-12,2026-09-12,Delta Moveis,Campinas-SP > Curitiba-PR,Paletizada,Truck,21332,530,1882.09,2288.71,No prazo,0
+E0338,2026-09-10,2026-09-12,2026-09-12,Alfa Alimentos,Campinas-SP > Curitiba-PR,Fracionada,Toco,5962,530,1942.05,2316.4,No prazo,0
+E0336,2026-09-11,2026-09-13,2026-09-13,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,VUC,2757,590,1650.33,2038.64,No prazo,0
+E0372,2026-09-11,2026-09-12,2026-09-12,Delta Moveis,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,1915,100,694.9,781.94,No prazo,0
+E0195,2026-09-11,2026-09-12,2026-09-12,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Seca,VUC,8221,220,696.05,805.07,No prazo,0
+E0060,2026-09-12,2026-09-13,2026-09-13,Beta Autopecas,Campinas-SP > Santos-SP,Fracionada,Carreta,20690,150,1008.45,1277.45,No prazo,0
+E0281,2026-09-12,2026-09-13,2026-09-13,Beta Autopecas,Campinas-SP > Santos-SP,Refrigerada,Toco,13262,150,722.61,893.79,No prazo,0
+E0272,2026-09-13,2026-09-14,2026-09-14,Delta Moveis,Campinas-SP > Santos-SP,Refrigerada,VUC,8230,150,645.54,855.44,No prazo,0
+E0420,2026-09-13,2026-09-14,2026-09-16,Gama Farma,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,4256,100,839.49,1110.79,Atrasada,2
+E0238,2026-09-14,2026-09-16,2026-09-16,Gama Farma,Campinas-SP > Belo Horizonte-MG,Seca,Carreta,20812,590,2911.74,3997.22,No prazo,0
+E0307,2026-09-14,2026-09-16,2026-09-17,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,3140,500,2732.66,3579.24,Atrasada,1
+E0187,2026-09-14,2026-09-16,2026-09-16,Omega Varejo,Campinas-SP > Curitiba-PR,Seca,Carreta,10688,530,2722.46,3415.36,No prazo,0
+E0289,2026-09-15,2026-09-16,2026-09-16,Delta Moveis,Campinas-SP > Santos-SP,Fracionada,Carreta,3008,150,894.29,1069.52,No prazo,0
+E0410,2026-09-15,2026-09-17,2026-09-17,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,20331,500,2363.19,3176.76,No prazo,0
+E0386,2026-09-16,2026-09-18,2026-09-18,Delta Moveis,Campinas-SP > Curitiba-PR,Seca,Carreta,11544,530,2545.73,3273.71,No prazo,0
+E0235,2026-09-16,2026-09-18,2026-09-18,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Carreta,2504,500,2844.63,3683.02,No prazo,0
+E0389,2026-09-16,2026-09-18,2026-09-20,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,15496,590,1643.19,2089.69,Atrasada,2
+E0292,2026-09-17,2026-09-18,2026-09-18,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Refrigerada,VUC,1356,100,609.82,696.79,No prazo,0
+E0230,2026-09-17,2026-09-19,2026-09-21,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,Truck,2561,590,2005.32,2339.8,Atrasada,2
+E0301,2026-09-18,2026-09-19,2026-09-21,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,5509,220,832.18,986.22,Atrasada,2
+E0282,2026-09-18,2026-09-20,2026-09-20,Alfa Alimentos,Campinas-SP > Curitiba-PR,Refrigerada,Carreta,9420,530,3454.9,4388.1,No prazo,0
+E0358,2026-09-19,2026-09-20,2026-09-20,Beta Autopecas,Campinas-SP > Santos-SP,Fracionada,Carreta,2054,150,784.46,962.07,No prazo,0
+E0178,2026-09-20,2026-09-22,2026-09-22,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,Truck,22293,590,2272.6,2988.41,No prazo,0
+E0163,2026-09-20,2026-09-21,2026-09-21,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Fracionada,VUC,1173,100,434.77,513.59,No prazo,0
+E0397,2026-09-20,2026-09-21,2026-09-21,Beta Autopecas,Campinas-SP > Santos-SP,Paletizada,Toco,12071,150,710.55,870.34,No prazo,0
+E0014,2026-09-20,2026-09-21,2026-09-21,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Seca,VUC,16703,220,694.4,934.89,No prazo,0
+E0349,2026-09-20,2026-09-21,2026-09-24,Delta Moveis,Campinas-SP > Santos-SP,Paletizada,Carreta,23472,150,1011.46,1339.8,Atrasada,3
+E0103,2026-09-20,2026-09-21,2026-09-21,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Seca,Toco,5751,100,428.76,516.37,No prazo,0
+E0100,2026-09-21,2026-09-22,2026-09-22,Omega Varejo,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,23973,100,499.03,568.62,No prazo,0
+E0127,2026-09-22,2026-09-23,2026-09-23,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,2452,100,714.8,902.49,No prazo,0
+E0089,2026-09-22,2026-09-24,2026-09-24,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,3289,590,1935.69,2505.24,No prazo,0
+E0304,2026-09-22,2026-09-23,2026-09-23,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Paletizada,Truck,14138,100,484.6,591.02,No prazo,0
+E0160,2026-09-23,2026-09-24,2026-09-25,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,15668,220,935.25,1286.86,Atrasada,1
+E0363,2026-09-23,2026-09-24,2026-09-24,Gama Farma,Campinas-SP > Sao Paulo-SP,Fracionada,Toco,8931,100,385.14,446.49,No prazo,0
+E0356,2026-09-24,2026-09-25,2026-09-25,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Paletizada,Truck,10743,100,481.9,561.04,No prazo,0
+E0251,2026-09-25,2026-09-27,2026-09-27,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,815,590,1920.1,2158.86,No prazo,0
+E0203,2026-09-25,2026-09-26,2026-09-26,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Refrigerada,VUC,20389,220,950.74,1247.58,No prazo,0
+E0225,2026-09-25,2026-09-26,2026-09-26,Omega Varejo,Campinas-SP > Santos-SP,Paletizada,Toco,23301,150,674.97,896.71,No prazo,0
+E0220,2026-09-26,2026-09-27,2026-09-27,Gama Farma,Campinas-SP > Santos-SP,Refrigerada,Truck,11346,150,937.24,1096.78,No prazo,0
+E0053,2026-09-27,2026-09-28,2026-09-28,Omega Varejo,Campinas-SP > Santos-SP,Paletizada,Toco,20375,150,694.35,927.62,No prazo,0
+E0335,2026-09-27,2026-09-28,2026-09-28,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,Truck,2320,100,502.52,588.71,No prazo,0
+E0161,2026-09-27,2026-09-29,2026-09-30,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Fracionada,Carreta,6843,590,3127.93,4024.73,Atrasada,1
+E0229,2026-09-27,2026-09-28,2026-09-28,Gama Farma,Campinas-SP > Santos-SP,Seca,Toco,8638,150,716.9,816.54,No prazo,0
+E0013,2026-09-28,2026-09-30,2026-10-02,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Seca,Truck,22638,500,2023.65,2325.18,Atrasada,2
+E0095,2026-09-29,2026-09-30,2026-10-03,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,6545,220,1010.42,1358.66,Atrasada,3
+E0199,2026-09-29,2026-10-01,2026-10-01,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Seca,Truck,14420,590,2111.03,2783.61,No prazo,0
+E0208,2026-09-29,2026-09-30,2026-09-30,Sigma Quimica,Campinas-SP > Santos-SP,Seca,Carreta,17296,150,926.07,1152.38,No prazo,0
+E0216,2026-09-30,2026-10-02,2026-10-02,Sigma Quimica,Campinas-SP > Curitiba-PR,Refrigerada,VUC,10824,530,1851.73,2117.01,No prazo,0
+E0378,2026-09-30,2026-10-02,2026-10-04,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,5658,500,1669.41,1908.97,Atrasada,2
+E0387,2026-09-30,2026-10-01,2026-10-01,Gama Farma,Campinas-SP > Santos-SP,Paletizada,Carreta,21848,150,756.25,939.57,No prazo,0
+E0073,2026-09-30,2026-10-01,2026-10-01,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,Toco,865,150,686.93,812.82,No prazo,0
+E0394,2026-10-01,2026-10-03,2026-10-05,Alfa Alimentos,Campinas-SP > Curitiba-PR,Seca,Carreta,12525,530,2870.5,3357.19,Atrasada,2
+E0409,2026-10-01,2026-10-03,2026-10-03,Sigma Quimica,Campinas-SP > Curitiba-PR,Refrigerada,Truck,4642,530,2356.28,2736.68,No prazo,0
+E0244,2026-10-01,2026-10-02,2026-10-02,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,8142,220,1079.45,1339.84,No prazo,0
+E0206,2026-10-01,2026-10-02,2026-10-02,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Fracionada,Carreta,22606,220,1314.66,1509.98,No prazo,0
+E0194,2026-10-02,2026-10-04,2026-10-06,Beta Autopecas,Campinas-SP > Curitiba-PR,Paletizada,Carreta,10542,530,2941.69,3558.85,Atrasada,2
+E0404,2026-10-02,2026-10-04,2026-10-04,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Seca,Truck,22308,590,2086.78,2700.18,No prazo,0
+E0102,2026-10-03,2026-10-05,2026-10-05,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Seca,Carreta,20981,500,2373.24,3118.82,No prazo,0
+E0157,2026-10-03,2026-10-04,2026-10-04,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Carreta,2828,220,1596.74,2108.38,No prazo,0
+E0371,2026-10-03,2026-10-05,2026-10-05,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,5942,500,1826.14,2368.52,No prazo,0
+E0360,2026-10-04,2026-10-05,2026-10-05,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Paletizada,Truck,14311,220,1067.27,1361.9,No prazo,0
+E0228,2026-10-04,2026-10-05,2026-10-05,Omega Varejo,Campinas-SP > Sao Paulo-SP,Fracionada,Truck,15158,100,565.31,641.63,No prazo,0
+E0068,2026-10-04,2026-10-05,2026-10-05,Delta Moveis,Campinas-SP > Sao Paulo-SP,Paletizada,Toco,23477,100,496.21,680.32,No prazo,0
+E0097,2026-10-04,2026-10-05,2026-10-05,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,11193,220,788.51,1074.38,No prazo,0
+E0299,2026-10-05,2026-10-07,2026-10-07,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,18234,590,1801.72,2387.21,No prazo,0
+E0267,2026-10-05,2026-10-07,2026-10-07,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,3805,500,1871.67,2257.94,No prazo,0
+E0248,2026-10-06,2026-10-08,2026-10-11,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,16311,500,1607.37,1870.56,Atrasada,3
+E0197,2026-10-06,2026-10-08,2026-10-08,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,VUC,16597,500,1686.2,2089.0,No prazo,0
+E0416,2026-10-06,2026-10-08,2026-10-08,Gama Farma,Campinas-SP > Curitiba-PR,Seca,Toco,21709,530,1680.37,2125.42,No prazo,0
+E0366,2026-10-07,2026-10-09,2026-10-09,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Truck,15014,500,2569.45,3417.88,No prazo,0
+E0237,2026-10-07,2026-10-09,2026-10-09,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,8062,590,1684.54,2114.98,No prazo,0
+E0087,2026-10-07,2026-10-09,2026-10-09,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,19896,500,1875.61,2395.09,No prazo,0
+E0224,2026-10-07,2026-10-08,2026-10-08,Gama Farma,Campinas-SP > Santos-SP,Seca,VUC,12343,150,486.37,605.2,No prazo,0
+E0414,2026-10-08,2026-10-10,2026-10-10,Delta Moveis,Campinas-SP > Curitiba-PR,Refrigerada,Truck,16410,530,2364.59,2679.3,No prazo,0
+E0029,2026-10-09,2026-10-10,2026-10-10,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,Truck,22425,100,565.32,669.35,No prazo,0
+E0380,2026-10-10,2026-10-11,2026-10-11,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Seca,Toco,4635,100,397.09,467.84,No prazo,0
+E0295,2026-10-10,2026-10-11,2026-10-14,Alfa Alimentos,Campinas-SP > Santos-SP,Refrigerada,Toco,2242,150,637.09,754.9,Atrasada,3
+E0276,2026-10-11,2026-10-13,2026-10-13,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,12559,500,2279.54,2962.29,No prazo,0
+E0375,2026-10-11,2026-10-13,2026-10-13,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Refrigerada,Truck,10494,590,2788.62,3740.48,No prazo,0
+E0382,2026-10-12,2026-10-14,2026-10-16,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Seca,Truck,17061,500,2000.62,2557.5,Atrasada,2
+E0055,2026-10-12,2026-10-14,2026-10-14,Sigma Quimica,Campinas-SP > Curitiba-PR,Refrigerada,VUC,14713,530,1822.29,2200.09,No prazo,0
+E0403,2026-10-12,2026-10-13,2026-10-13,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,5555,220,718.78,933.65,No prazo,0
+E0156,2026-10-13,2026-10-14,2026-10-14,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Fracionada,VUC,897,100,379.72,459.02,No prazo,0
+E0348,2026-10-13,2026-10-15,2026-10-15,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,19502,590,1840.53,2528.38,No prazo,0
+E0144,2026-10-13,2026-10-14,2026-10-14,Delta Moveis,Campinas-SP > Sao Paulo-SP,Paletizada,VUC,7560,100,454.93,584.42,No prazo,0
+E0158,2026-10-13,2026-10-14,2026-10-14,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,19870,100,724.66,942.16,No prazo,0
+E0256,2026-10-14,2026-10-15,2026-10-15,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Refrigerada,Toco,9183,100,495.47,670.78,No prazo,0
+E0145,2026-10-14,2026-10-16,2026-10-17,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,21449,500,1348.41,1579.38,Atrasada,1
+E0283,2026-10-16,2026-10-17,2026-10-17,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Paletizada,Carreta,15293,220,1285.49,1616.13,No prazo,0
+E0056,2026-10-17,2026-10-18,2026-10-18,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,12851,100,715.05,877.99,No prazo,0
+E0059,2026-10-18,2026-10-20,2026-10-20,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,9243,500,2252.69,2914.77,No prazo,0
+E0326,2026-10-18,2026-10-19,2026-10-19,Beta Autopecas,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,1083,220,945.16,1228.99,No prazo,0
+E0271,2026-10-18,2026-10-19,2026-10-19,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,23511,220,1017.62,1323.05,No prazo,0
+E0054,2026-10-19,2026-10-21,2026-10-21,Beta Autopecas,Campinas-SP > Curitiba-PR,Fracionada,Toco,8793,530,1914.85,2525.9,No prazo,0
+E0025,2026-10-19,2026-10-20,2026-10-20,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Seca,Truck,8045,100,481.28,647.23,No prazo,0
+E0201,2026-10-19,2026-10-21,2026-10-21,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Seca,Carreta,3468,590,3147.94,3982.26,No prazo,0
+E0227,2026-10-19,2026-10-21,2026-10-23,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Carreta,11051,500,2803.05,3661.9,Atrasada,2
+E0083,2026-10-20,2026-10-21,2026-10-21,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Seca,Toco,15062,100,393.24,464.1,No prazo,0
+E0078,2026-10-20,2026-10-22,2026-10-25,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Refrigerada,Toco,3661,590,2350.53,2901.78,Atrasada,3
+E0359,2026-10-20,2026-10-21,2026-10-21,Sigma Quimica,Campinas-SP > Santos-SP,Paletizada,VUC,10045,150,581.84,734.81,No prazo,0
+E0122,2026-10-20,2026-10-21,2026-10-21,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Carreta,11066,220,1619.91,1815.49,No prazo,0
+E0261,2026-10-20,2026-10-22,2026-10-24,Delta Moveis,Campinas-SP > Curitiba-PR,Refrigerada,Toco,3108,530,2447.28,2787.73,Atrasada,2
+E0247,2026-10-20,2026-10-22,2026-10-22,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Fracionada,VUC,5294,500,1469.76,1964.59,No prazo,0
+E0072,2026-10-21,2026-10-22,2026-10-22,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,Truck,8208,100,708.41,837.68,No prazo,0
+E0027,2026-10-21,2026-10-22,2026-10-22,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,Carreta,6522,150,1016.1,1332.4,No prazo,0
+E0114,2026-10-21,2026-10-23,2026-10-23,Alfa Alimentos,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,8965,590,2285.48,3004.82,No prazo,0
+E0182,2026-10-22,2026-10-23,2026-10-25,Gama Farma,Campinas-SP > Sao Paulo-SP,Paletizada,Toco,7331,100,527.05,617.73,Atrasada,2
+E0265,2026-10-22,2026-10-23,2026-10-23,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,5854,220,1010.61,1170.23,No prazo,0
+E0275,2026-10-23,2026-10-24,2026-10-24,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,VUC,14405,150,496.61,622.14,No prazo,0
+E0352,2026-10-23,2026-10-24,2026-10-24,Delta Moveis,Campinas-SP > Sao Paulo-SP,Refrigerada,VUC,2849,100,494.32,635.4,No prazo,0
+E0257,2026-10-23,2026-10-24,2026-10-27,Alfa Alimentos,Campinas-SP > Santos-SP,Refrigerada,VUC,813,150,746.32,974.18,Atrasada,3
+E0067,2026-10-23,2026-10-24,2026-10-24,Gama Farma,Campinas-SP > Sao Paulo-SP,Fracionada,VUC,2559,100,553.18,679.98,No prazo,0
+E0180,2026-10-24,2026-10-25,2026-10-25,Omega Varejo,Campinas-SP > Sao Paulo-SP,Refrigerada,Toco,12455,100,635.04,733.98,No prazo,0
+E0137,2026-10-24,2026-10-26,2026-10-26,Alfa Alimentos,Campinas-SP > Rio de Janeiro-RJ,Seca,Carreta,5458,500,2198.61,2617.99,No prazo,0
+E0376,2026-10-24,2026-10-25,2026-10-25,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,2188,100,755.11,984.06,No prazo,0
+E0217,2026-10-25,2026-10-26,2026-10-27,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,13993,220,1236.08,1704.88,Atrasada,1
+E0150,2026-10-25,2026-10-26,2026-10-26,Beta Autopecas,Campinas-SP > Santos-SP,Paletizada,Toco,16728,150,517.96,689.33,No prazo,0
+E0223,2026-10-25,2026-10-26,2026-10-26,Gama Farma,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,2335,100,587.52,719.95,No prazo,0
+E0133,2026-10-26,2026-10-28,2026-10-30,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,7648,500,2257.77,2596.14,Atrasada,2
+E0270,2026-10-26,2026-10-27,2026-10-27,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,13175,220,779.09,992.54,No prazo,0
+E0205,2026-10-28,2026-10-30,2026-11-02,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,Toco,9000,590,2112.6,2394.32,Atrasada,3
+E0396,2026-10-29,2026-10-31,2026-11-02,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Seca,Truck,10071,590,2402.41,3018.08,Atrasada,2
+E0345,2026-10-30,2026-10-31,2026-11-02,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,18751,100,600.34,748.93,Atrasada,2
+E0191,2026-10-30,2026-11-01,2026-11-01,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,VUC,18768,500,1913.41,2165.64,No prazo,0
+E0342,2026-10-31,2026-11-01,2026-11-01,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Paletizada,Truck,15756,220,955.6,1312.26,No prazo,0
+E0030,2026-10-31,2026-11-01,2026-11-01,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,Toco,21840,100,455.21,534.01,No prazo,0
+E0044,2026-10-31,2026-11-02,2026-11-03,Gama Farma,Campinas-SP > Curitiba-PR,Paletizada,Toco,20164,530,1811.12,2117.96,Atrasada,1
+E0385,2026-11-01,2026-11-03,2026-11-03,Sigma Quimica,Campinas-SP > Curitiba-PR,Paletizada,Carreta,23935,530,2652.35,3149.54,No prazo,0
+E0269,2026-11-02,2026-11-03,2026-11-05,Beta Autopecas,Campinas-SP > Santos-SP,Fracionada,VUC,6120,150,636.42,817.52,Atrasada,2
+E0177,2026-11-02,2026-11-03,2026-11-03,Delta Moveis,Campinas-SP > Santos-SP,Refrigerada,Toco,11819,150,778.46,996.32,No prazo,0
+E0146,2026-11-02,2026-11-03,2026-11-03,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,20876,220,1375.67,1748.01,No prazo,0
+E0309,2026-11-03,2026-11-05,2026-11-05,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,VUC,7032,590,1847.0,2256.77,No prazo,0
+E0381,2026-11-03,2026-11-05,2026-11-07,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Paletizada,Toco,12636,590,1903.51,2281.47,Atrasada,2
+E0221,2026-11-04,2026-11-05,2026-11-05,Delta Moveis,Campinas-SP > Santos-SP,Fracionada,VUC,3142,150,475.3,591.34,No prazo,0
+E0116,2026-11-04,2026-11-05,2026-11-05,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Toco,23272,220,776.37,878.69,No prazo,0
+E0260,2026-11-05,2026-11-07,2026-11-07,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Truck,21078,500,2156.85,2543.61,No prazo,0
+E0253,2026-11-06,2026-11-08,2026-11-08,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,13305,500,1678.77,2126.83,No prazo,0
+E0081,2026-11-06,2026-11-07,2026-11-07,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Fracionada,Toco,14807,220,880.11,1055.6,No prazo,0
+E0082,2026-11-06,2026-11-07,2026-11-07,Omega Varejo,Campinas-SP > Sao Paulo-SP,Seca,Carreta,20796,100,609.95,721.18,No prazo,0
+E0390,2026-11-06,2026-11-07,2026-11-07,Delta Moveis,Campinas-SP > Sao Paulo-SP,Refrigerada,Truck,22605,100,507.2,682.9,No prazo,0
+E0268,2026-11-06,2026-11-08,2026-11-11,Gama Farma,Campinas-SP > Curitiba-PR,Fracionada,VUC,14410,530,1689.82,2024.6,Atrasada,3
+E0159,2026-11-07,2026-11-08,2026-11-08,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Fracionada,Truck,13763,220,1000.76,1279.73,No prazo,0
+E0167,2026-11-07,2026-11-09,2026-11-09,Alfa Alimentos,Campinas-SP > Curitiba-PR,Seca,Toco,19853,530,1909.2,2258.4,No prazo,0
+E0369,2026-11-07,2026-11-09,2026-11-09,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,13880,500,1999.8,2634.09,No prazo,0
+E0092,2026-11-08,2026-11-10,2026-11-10,Alfa Alimentos,Campinas-SP > Curitiba-PR,Refrigerada,VUC,18296,530,1932.28,2407.67,No prazo,0
+E0051,2026-11-09,2026-11-11,2026-11-11,Beta Autopecas,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Toco,13395,500,1677.02,2267.48,No prazo,0
+E0001,2026-11-11,2026-11-12,2026-11-12,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Paletizada,Carreta,7614,100,694.79,939.33,No prazo,0
+E0284,2026-11-11,2026-11-13,2026-11-13,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,19534,590,1945.75,2491.56,No prazo,0
+E0009,2026-11-11,2026-11-12,2026-11-12,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,VUC,2132,150,602.66,737.84,No prazo,0
+E0192,2026-11-12,2026-11-14,2026-11-14,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,20554,500,2160.96,2726.81,No prazo,0
+E0193,2026-11-12,2026-11-14,2026-11-14,Delta Moveis,Campinas-SP > Belo Horizonte-MG,Refrigerada,Toco,10046,590,2492.14,3076.04,No prazo,0
+E0239,2026-11-12,2026-11-13,2026-11-13,Delta Moveis,Campinas-SP > Santos-SP,Paletizada,Toco,13677,150,720.35,907.54,No prazo,0
+E0043,2026-11-12,2026-11-14,2026-11-16,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Paletizada,Truck,4079,500,1752.89,1980.67,Atrasada,2
+E0219,2026-11-12,2026-11-14,2026-11-14,Omega Varejo,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Carreta,16822,500,2288.87,2760.33,No prazo,0
+E0310,2026-11-13,2026-11-14,2026-11-14,Beta Autopecas,Campinas-SP > Sao Paulo-SP,Fracionada,Toco,3994,100,415.86,522.88,No prazo,0
+E0287,2026-11-13,2026-11-14,2026-11-14,Omega Varejo,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Toco,9764,220,1002.38,1284.1,No prazo,0
+E0003,2026-11-14,2026-11-15,2026-11-15,Omega Varejo,Campinas-SP > Santos-SP,Fracionada,Carreta,15019,150,841.63,1108.67,No prazo,0
+E0315,2026-11-14,2026-11-15,2026-11-15,Sigma Quimica,Campinas-SP > Santos-SP,Seca,VUC,23194,150,584.96,663.96,No prazo,0
+E0245,2026-11-14,2026-11-16,2026-11-18,Gama Farma,Campinas-SP > Belo Horizonte-MG,Paletizada,VUC,17103,590,1682.42,2089.68,Atrasada,2
+E0303,2026-11-15,2026-11-16,2026-11-16,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Seca,Truck,7293,100,454.28,570.15,No prazo,0
+E0129,2026-11-15,2026-11-16,2026-11-18,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,Toco,15096,150,749.91,917.64,Atrasada,2
+E0126,2026-11-16,2026-11-18,2026-11-20,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Fracionada,Truck,2293,500,1818.17,2268.11,Atrasada,2
+E0138,2026-11-17,2026-11-19,2026-11-19,Delta Moveis,Campinas-SP > Curitiba-PR,Fracionada,Toco,9251,530,1802.66,2220.48,No prazo,0
+E0085,2026-11-17,2026-11-18,2026-11-18,Delta Moveis,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,21521,220,1094.01,1245.6,No prazo,0
+E0074,2026-11-17,2026-11-19,2026-11-22,Gama Farma,Campinas-SP > Rio de Janeiro-RJ,Fracionada,VUC,14242,500,1536.51,1902.16,Atrasada,3
+E0046,2026-11-17,2026-11-18,2026-11-18,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Paletizada,VUC,22152,100,415.16,524.82,No prazo,0
+E0250,2026-11-19,2026-11-20,2026-11-20,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Fracionada,Carreta,20966,100,577.32,679.43,No prazo,0
+E0132,2026-11-19,2026-11-20,2026-11-20,Delta Moveis,Campinas-SP > Sao Paulo-SP,Paletizada,Toco,23927,100,450.57,545.83,No prazo,0
+E0008,2026-11-19,2026-11-21,2026-11-21,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Seca,Carreta,17802,590,2730.47,3249.77,No prazo,0
+E0019,2026-11-19,2026-11-20,2026-11-20,Gama Farma,Campinas-SP > Santos-SP,Fracionada,Toco,4265,150,497.2,632.92,No prazo,0
+E0285,2026-11-20,2026-11-21,2026-11-21,Gama Farma,Campinas-SP > Santos-SP,Seca,Carreta,10562,150,799.68,973.26,No prazo,0
+E0306,2026-11-21,2026-11-22,2026-11-22,Alfa Alimentos,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,14721,220,1235.7,1432.62,No prazo,0
+E0412,2026-11-21,2026-11-23,2026-11-23,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,VUC,17309,500,1851.11,2281.57,No prazo,0
+E0280,2026-11-21,2026-11-22,2026-11-22,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Refrigerada,Carreta,18384,220,1513.55,1786.42,No prazo,0
+E0395,2026-11-21,2026-11-22,2026-11-22,Sigma Quimica,Campinas-SP > Sao Paulo-SP,Refrigerada,Carreta,23025,100,668.36,815.21,No prazo,0
+E0300,2026-11-22,2026-11-23,2026-11-23,Alfa Alimentos,Campinas-SP > Sao Paulo-SP,Seca,Toco,833,100,526.32,651.95,No prazo,0
+E0147,2026-11-22,2026-11-24,2026-11-24,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Paletizada,VUC,5246,500,1563.4,1874.1,No prazo,0
+E0232,2026-11-22,2026-11-23,2026-11-23,Omega Varejo,Campinas-SP > Santos-SP,Refrigerada,VUC,4187,150,719.23,829.35,No prazo,0
+E0109,2026-11-23,2026-11-24,2026-11-24,Alfa Alimentos,Campinas-SP > Santos-SP,Fracionada,VUC,7840,150,627.35,733.64,No prazo,0
+E0120,2026-11-23,2026-11-25,2026-11-25,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Paletizada,Truck,13346,590,2587.96,3453.09,No prazo,0
+E0401,2026-11-23,2026-11-24,2026-11-24,Alfa Alimentos,Campinas-SP > Santos-SP,Paletizada,Toco,21981,150,702.53,897.46,No prazo,0
+E0400,2026-11-24,2026-11-25,2026-11-25,Delta Moveis,Campinas-SP > Sao Paulo-SP,Fracionada,Toco,4349,100,424.58,498.21,No prazo,0
+E0210,2026-11-25,2026-11-27,2026-11-27,Omega Varejo,Campinas-SP > Belo Horizonte-MG,Fracionada,Carreta,8377,590,2801.13,3698.91,No prazo,0
+E0118,2026-11-26,2026-11-28,2026-11-28,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Refrigerada,Toco,21760,500,2100.88,2865.92,No prazo,0
+E0364,2026-11-26,2026-11-27,2026-11-27,Alfa Alimentos,Campinas-SP > Santos-SP,Seca,VUC,18042,150,562.75,711.28,No prazo,0
+E0254,2026-11-26,2026-11-27,2026-11-27,Gama Farma,Campinas-SP > Ribeirao Preto-SP,Seca,Truck,3363,220,944.73,1071.88,No prazo,0
+E0279,2026-11-26,2026-11-28,2026-11-29,Gama Farma,Campinas-SP > Curitiba-PR,Seca,VUC,1764,530,1414.98,1823.16,Atrasada,1
+E0351,2026-11-27,2026-11-29,2026-11-29,Delta Moveis,Campinas-SP > Rio de Janeiro-RJ,Seca,Carreta,20039,500,2771.06,3262.74,No prazo,0
+E0211,2026-11-28,2026-11-29,2026-11-29,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Fracionada,VUC,16022,220,931.32,1217.82,No prazo,0
+E0084,2026-11-28,2026-11-30,2026-11-30,Sigma Quimica,Campinas-SP > Belo Horizonte-MG,Fracionada,Truck,22824,590,2220.07,2847.27,No prazo,0
+E0333,2026-11-28,2026-11-29,2026-11-29,Omega Varejo,Campinas-SP > Santos-SP,Seca,Carreta,11041,150,914.67,1118.66,No prazo,0
+E0317,2026-11-29,2026-11-30,2026-12-03,Sigma Quimica,Campinas-SP > Ribeirao Preto-SP,Seca,Carreta,16566,220,1331.66,1741.01,Atrasada,3
+E0184,2026-11-29,2026-11-30,2026-11-30,Omega Varejo,Campinas-SP > Sao Paulo-SP,Paletizada,VUC,5461,100,537.28,626.07,No prazo,0
+E0384,2026-11-30,2026-12-01,2026-12-01,Gama Farma,Campinas-SP > Santos-SP,Refrigerada,Carreta,17250,150,1256.25,1687.02,No prazo,0
+E0296,2026-11-30,2026-12-02,2026-12-02,Beta Autopecas,Campinas-SP > Belo Horizonte-MG,Fracionada,Toco,4958,590,1897.91,2310.79,No prazo,0
+E0319,2026-11-30,2026-12-02,2026-12-02,Sigma Quimica,Campinas-SP > Rio de Janeiro-RJ,Seca,Toco,15215,500,1669.79,2116.28,No prazo,0
+E0322,2026-11-30,2026-12-01,2026-12-01,Sigma Quimica,Campinas-SP > Santos-SP,Fracionada,Carreta,10844,150,939.98,1119.07,No prazo,0
