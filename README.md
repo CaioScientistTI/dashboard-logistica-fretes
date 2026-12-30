@@ -1,8 +1,20 @@
 # Dashboard de Logística e Fretes (Looker Studio + Python)
 
-Projeto de **BI e Análise de Dados Logísticos** com dataset fictício de **420 entregas** (`2026-06-01` a `2026-11-30`), estruturado para modelagem de indicadores no **Looker Studio** e acompanhado de um script Python auditável (`analyze_freights.py`) com testes automatizados para garantir reprodutibilidade dos números.
+![Python 3.12](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tests 5/5](https://img.shields.io/badge/Tests-5%2F5%20unittest-1B6B52?style=flat-square)
+![Zero Dependencies](https://img.shields.io/badge/Runtime-Zero%20External%20Deps-06264D?style=flat-square)
+
+Projeto de **BI e Engenharia de Dados Logísticos** com dataset fictício de **420 entregas** (`2026-06-01` a `2026-11-30`), estruturado para modelagem de indicadores no **Looker Studio** e acompanhado de um pipeline Python auditável (`analyze_freights.py`) com **aritmética `Decimal`, validação estrita de schema CSV, quebras por rota/cliente/veículo/tipo de carga, CLI `--json` e suíte `unittest`**.
 
 > **Transparência:** todos os dados de [`entregas_ficticias_transportadora.csv`](entregas_ficticias_transportadora.csv) são **100% fictícios**, criados exclusivamente para demonstração de modelagem de KPIs logísticos e automação analítica em portfólio.
+
+```mermaid
+flowchart LR
+    CSV["entregas_ficticias_transportadora.csv (420 linhas)"] --> Val["Validação de Schema & Regras (load_deliveries)"]
+    Val --> KPI["Agregação Decimal (OTIF · Margem · R$/km · Rota/Cliente/Veículo/Carga)"]
+    KPI --> Out1["Looker Studio (Dashboard Executivo)"]
+    KPI --> Out2["CLI --json & Testes em CI (GitHub Actions)"]
+```
 
 ---
 
