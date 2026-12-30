@@ -1,5 +1,6 @@
 # Dashboard de Logística e Fretes (Looker Studio + Python)
 
+[![CI — Freight KPIs & Data Integrity](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml/badge.svg)](https://github.com/CaioScientistTI/dashboard-logistica-fretes/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tests 5/5](https://img.shields.io/badge/Tests-5%2F5%20unittest-1B6B52?style=flat-square)
 ![Zero Dependencies](https://img.shields.io/badge/Runtime-Zero%20External%20Deps-06264D?style=flat-square)

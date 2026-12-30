@@ -1,0 +1,27 @@
+name: CI — Freight KPIs & Data Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-python:
+    name: Python 3.12 (Unittest & CLI JSON Smoke)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run freight KPI unit tests
+        run: python3 -m unittest -v
+      - name: Verify CLI human & JSON outputs
+        run: |
+          python3 analyze_freights.py
+          python3 analyze_freights.py --json > /tmp/kpis.json
+          python3 -c 'import json; d = json.load(open("/tmp/kpis.json")); assert d["total_entregas"] == 420 and len(d["por_veiculo"]) == 4 and len(d["por_tipo_carga"]) == 4'
